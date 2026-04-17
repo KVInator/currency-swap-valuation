@@ -1,0 +1,2 @@
+series,start_date,end_date,repetitions,avg_query_time_without_index_sec,avg_query_time_with_index_sec,improvement_pct
+EURUSD,2014-01-01,2023-11-30,300,0.001974252916649372,0.0018655218066608843,5.50745596329279

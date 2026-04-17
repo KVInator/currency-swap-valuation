@@ -1,0 +1,2 @@
+start_date,end_date,observations,return_observations,spot_min,spot_max,spot_mean,daily_return_mean,daily_return_std,annualized_volatility
+2014-01-02,2023-11-30,2477,2476,0.9616,1.3927,1.144087202260799,-9.115799101474772e-05,0.004972498492321138,0.07893596643195211

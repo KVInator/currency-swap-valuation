@@ -22,14 +22,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Generated outputs
-outputs/figures/*
-outputs/tables/*
-
-# Keep folder structure
-!outputs/figures/.gitkeep
-!outputs/tables/.gitkeep
-
 # Data files
 data/raw/*
 data/processed/*
@@ -39,3 +31,6 @@ data/sql/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/sql/.gitkeep
+
+# Optional: do not track local database file
+data/sql/*.db

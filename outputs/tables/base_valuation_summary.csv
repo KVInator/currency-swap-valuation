@@ -1,0 +1,2 @@
+spot_fx,fx_volatility,contract_domestic_fixed_rate,initial_exchange_value_receiver,contract_pv_mean_receiver,contract_pv_std_receiver,contract_pv_p05_receiver,fair_domestic_fixed_rate,risk_adjusted_domestic_fixed_rate,risk_premium_bps,risk_adjusted_pv_mean_receiver,risk_adjusted_pv_p05_receiver
+1.0908,0.07893596643195211,0.04,0.0,-51062.33022650777,2193555.7825427097,-3993549.944305134,0.04063178265606201,0.0424118986703523,17.801160142902916,143873.64213154887,-3797494.235534941
