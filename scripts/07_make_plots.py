@@ -5,9 +5,6 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 if str(ROOT_DIR) not in sys.path:
     sys.path.append(str(ROOT_DIR))
 
-from src.config import ensure_directories
-from src.market_data import download_fx_data, save_raw_fx_data
-
 from src.analytics import summarize_vol_sensitivity
 from src.config import FIGURES_DIR, FX_SERIES_NAME, RANDOM_SEED, TABLES_DIR, ensure_directories
 from src.gk_model import simulate_single_fx_path
@@ -17,9 +14,9 @@ from src.plots import (
     plot_fx_series,
     plot_log_return_histogram,
     plot_premium_change_pct,
+    plot_risk_adjusted_rate_vs_volatility,
     plot_sample_fx_path,
 )
-
 
 
 def main() -> None:
@@ -49,8 +46,9 @@ def main() -> None:
         vol_df = pd.read_csv(vol_df_path)
         vol_df = summarize_vol_sensitivity(vol_df)
         plot_fair_rate_vs_volatility(vol_df, FIGURES_DIR / "fair_rate_vs_volatility.png")
+        plot_risk_adjusted_rate_vs_volatility(vol_df, FIGURES_DIR / "risk_adjusted_rate_vs_volatility.png")
         plot_premium_change_pct(vol_df, FIGURES_DIR / "premium_change_pct_vs_volatility.png")
-        print("All plots generated, including sensitivity plots.")
+        print("All plots generated, including stochastic sensitivity plots.")
     else:
         print("Base plots generated. Run 06_run_vol_sensitivity.py before generating sensitivity plots.")
 
